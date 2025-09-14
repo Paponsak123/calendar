@@ -1,0 +1,667 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		4BEDFC312E76E8BE00827C23 /* 9.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 4BEDFC2D2E76E8BE00827C23 /* 9.jpeg */; };
+		4BEDFC322E76E8BE00827C23 /* 2.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 4BEDFC262E76E8BE00827C23 /* 2.jpeg */; };
+		4BEDFC332E76E8BE00827C23 /* 5.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 4BEDFC292E76E8BE00827C23 /* 5.jpeg */; };
+		4BEDFC342E76E8BE00827C23 /* 7.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 4BEDFC2B2E76E8BE00827C23 /* 7.jpeg */; };
+		4BEDFC352E76E8BE00827C23 /* 12.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 4BEDFC302E76E8BE00827C23 /* 12.jpeg */; };
+		4BEDFC362E76E8BE00827C23 /* 8.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 4BEDFC2C2E76E8BE00827C23 /* 8.jpeg */; };
+		4BEDFC372E76E8BE00827C23 /* 1.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 4BEDFC252E76E8BE00827C23 /* 1.jpeg */; };
+		4BEDFC382E76E8BE00827C23 /* 11.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 4BEDFC2F2E76E8BE00827C23 /* 11.jpeg */; };
+		4BEDFC392E76E8BE00827C23 /* 6.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 4BEDFC2A2E76E8BE00827C23 /* 6.jpeg */; };
+		4BEDFC3A2E76E8BE00827C23 /* 4.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 4BEDFC282E76E8BE00827C23 /* 4.jpeg */; };
+		4BEDFC3B2E76E8BE00827C23 /* 3.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 4BEDFC272E76E8BE00827C23 /* 3.jpeg */; };
+		4BEDFC3C2E76E8BE00827C23 /* 10.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 4BEDFC2E2E76E8BE00827C23 /* 10.jpeg */; };
+		4BEDFC492E76ED9700827C23 /* i10.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 4BEDFC462E76ED9700827C23 /* i10.jpg */; };
+		4BEDFC4A2E76ED9700827C23 /* i2.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 4BEDFC3E2E76ED9700827C23 /* i2.jpg */; };
+		4BEDFC4B2E76ED9700827C23 /* i6.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 4BEDFC422E76ED9700827C23 /* i6.jpg */; };
+		4BEDFC4C2E76ED9700827C23 /* i4.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 4BEDFC402E76ED9700827C23 /* i4.jpg */; };
+		4BEDFC4D2E76ED9700827C23 /* i7.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 4BEDFC432E76ED9700827C23 /* i7.jpg */; };
+		4BEDFC4E2E76ED9700827C23 /* i9.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 4BEDFC452E76ED9700827C23 /* i9.jpg */; };
+		4BEDFC4F2E76ED9700827C23 /* i1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 4BEDFC3D2E76ED9700827C23 /* i1.jpg */; };
+		4BEDFC502E76ED9700827C23 /* i3.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 4BEDFC3F2E76ED9700827C23 /* i3.jpg */; };
+		4BEDFC512E76ED9700827C23 /* i12.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 4BEDFC482E76ED9700827C23 /* i12.jpg */; };
+		4BEDFC522E76ED9700827C23 /* i5.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 4BEDFC412E76ED9700827C23 /* i5.jpg */; };
+		4BEDFC532E76ED9700827C23 /* i11.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 4BEDFC472E76ED9700827C23 /* i11.jpg */; };
+		4BEDFC542E76ED9700827C23 /* i8.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 4BEDFC442E76ED9700827C23 /* i8.jpg */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		4BEDFBDC2E76E3B800827C23 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4BEDFBBD2E76E3B700827C23 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4BEDFBC42E76E3B700827C23;
+			remoteInfo = "iOS1: Calendar";
+		};
+		4BEDFBE62E76E3B800827C23 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4BEDFBBD2E76E3B700827C23 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4BEDFBC42E76E3B700827C23;
+			remoteInfo = "iOS1: Calendar";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		4BEDFBC52E76E3B700827C23 /* iOS1_Calendar.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = iOS1_Calendar.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4BEDFBDB2E76E3B800827C23 /* iOS1_CalendarTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = iOS1_CalendarTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		4BEDFBE52E76E3B800827C23 /* iOS1_CalendarUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = iOS1_CalendarUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		4BEDFC252E76E8BE00827C23 /* 1.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = 1.jpeg; sourceTree = "<group>"; };
+		4BEDFC262E76E8BE00827C23 /* 2.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = 2.jpeg; sourceTree = "<group>"; };
+		4BEDFC272E76E8BE00827C23 /* 3.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = 3.jpeg; sourceTree = "<group>"; };
+		4BEDFC282E76E8BE00827C23 /* 4.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = 4.jpeg; sourceTree = "<group>"; };
+		4BEDFC292E76E8BE00827C23 /* 5.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = 5.jpeg; sourceTree = "<group>"; };
+		4BEDFC2A2E76E8BE00827C23 /* 6.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = 6.jpeg; sourceTree = "<group>"; };
+		4BEDFC2B2E76E8BE00827C23 /* 7.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = 7.jpeg; sourceTree = "<group>"; };
+		4BEDFC2C2E76E8BE00827C23 /* 8.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = 8.jpeg; sourceTree = "<group>"; };
+		4BEDFC2D2E76E8BE00827C23 /* 9.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = 9.jpeg; sourceTree = "<group>"; };
+		4BEDFC2E2E76E8BE00827C23 /* 10.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = 10.jpeg; sourceTree = "<group>"; };
+		4BEDFC2F2E76E8BE00827C23 /* 11.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = 11.jpeg; sourceTree = "<group>"; };
+		4BEDFC302E76E8BE00827C23 /* 12.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = 12.jpeg; sourceTree = "<group>"; };
+		4BEDFC3D2E76ED9700827C23 /* i1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = i1.jpg; sourceTree = "<group>"; };
+		4BEDFC3E2E76ED9700827C23 /* i2.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = i2.jpg; sourceTree = "<group>"; };
+		4BEDFC3F2E76ED9700827C23 /* i3.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = i3.jpg; sourceTree = "<group>"; };
+		4BEDFC402E76ED9700827C23 /* i4.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = i4.jpg; sourceTree = "<group>"; };
+		4BEDFC412E76ED9700827C23 /* i5.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = i5.jpg; sourceTree = "<group>"; };
+		4BEDFC422E76ED9700827C23 /* i6.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = i6.jpg; sourceTree = "<group>"; };
+		4BEDFC432E76ED9700827C23 /* i7.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = i7.jpg; sourceTree = "<group>"; };
+		4BEDFC442E76ED9700827C23 /* i8.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = i8.jpg; sourceTree = "<group>"; };
+		4BEDFC452E76ED9700827C23 /* i9.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = i9.jpg; sourceTree = "<group>"; };
+		4BEDFC462E76ED9700827C23 /* i10.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = i10.jpg; sourceTree = "<group>"; };
+		4BEDFC472E76ED9700827C23 /* i11.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = i11.jpg; sourceTree = "<group>"; };
+		4BEDFC482E76ED9700827C23 /* i12.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = i12.jpg; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		4BEDFBED2E76E3B800827C23 /* Exceptions for "iOS1: Calendar" folder in "iOS1_Calendar" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 4BEDFBC42E76E3B700827C23 /* iOS1_Calendar */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		4BEDFBC72E76E3B700827C23 /* iOS1: Calendar */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				4BEDFBED2E76E3B800827C23 /* Exceptions for "iOS1: Calendar" folder in "iOS1_Calendar" target */,
+			);
+			path = "iOS1: Calendar";
+			sourceTree = "<group>";
+		};
+		4BEDFBDE2E76E3B800827C23 /* iOS1: CalendarTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "iOS1: CalendarTests";
+			sourceTree = "<group>";
+		};
+		4BEDFBE82E76E3B800827C23 /* iOS1: CalendarUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "iOS1: CalendarUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4BEDFBC22E76E3B700827C23 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4BEDFBD82E76E3B800827C23 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4BEDFBE22E76E3B800827C23 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4BEDFBBC2E76E3B700827C23 = {
+			isa = PBXGroup;
+			children = (
+				4BEDFC3D2E76ED9700827C23 /* i1.jpg */,
+				4BEDFC3E2E76ED9700827C23 /* i2.jpg */,
+				4BEDFC3F2E76ED9700827C23 /* i3.jpg */,
+				4BEDFC402E76ED9700827C23 /* i4.jpg */,
+				4BEDFC412E76ED9700827C23 /* i5.jpg */,
+				4BEDFC422E76ED9700827C23 /* i6.jpg */,
+				4BEDFC432E76ED9700827C23 /* i7.jpg */,
+				4BEDFC442E76ED9700827C23 /* i8.jpg */,
+				4BEDFC452E76ED9700827C23 /* i9.jpg */,
+				4BEDFC462E76ED9700827C23 /* i10.jpg */,
+				4BEDFC472E76ED9700827C23 /* i11.jpg */,
+				4BEDFC482E76ED9700827C23 /* i12.jpg */,
+				4BEDFC252E76E8BE00827C23 /* 1.jpeg */,
+				4BEDFC262E76E8BE00827C23 /* 2.jpeg */,
+				4BEDFC272E76E8BE00827C23 /* 3.jpeg */,
+				4BEDFC282E76E8BE00827C23 /* 4.jpeg */,
+				4BEDFC292E76E8BE00827C23 /* 5.jpeg */,
+				4BEDFC2A2E76E8BE00827C23 /* 6.jpeg */,
+				4BEDFC2B2E76E8BE00827C23 /* 7.jpeg */,
+				4BEDFC2C2E76E8BE00827C23 /* 8.jpeg */,
+				4BEDFC2D2E76E8BE00827C23 /* 9.jpeg */,
+				4BEDFC2E2E76E8BE00827C23 /* 10.jpeg */,
+				4BEDFC2F2E76E8BE00827C23 /* 11.jpeg */,
+				4BEDFC302E76E8BE00827C23 /* 12.jpeg */,
+				4BEDFBC72E76E3B700827C23 /* iOS1: Calendar */,
+				4BEDFBDE2E76E3B800827C23 /* iOS1: CalendarTests */,
+				4BEDFBE82E76E3B800827C23 /* iOS1: CalendarUITests */,
+				4BEDFBC62E76E3B700827C23 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		4BEDFBC62E76E3B700827C23 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4BEDFBC52E76E3B700827C23 /* iOS1_Calendar.app */,
+				4BEDFBDB2E76E3B800827C23 /* iOS1_CalendarTests.xctest */,
+				4BEDFBE52E76E3B800827C23 /* iOS1_CalendarUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4BEDFBC42E76E3B700827C23 /* iOS1_Calendar */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4BEDFBEE2E76E3B800827C23 /* Build configuration list for PBXNativeTarget "iOS1_Calendar" */;
+			buildPhases = (
+				4BEDFBC12E76E3B700827C23 /* Sources */,
+				4BEDFBC22E76E3B700827C23 /* Frameworks */,
+				4BEDFBC32E76E3B700827C23 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				4BEDFBC72E76E3B700827C23 /* iOS1: Calendar */,
+			);
+			name = iOS1_Calendar;
+			packageProductDependencies = (
+			);
+			productName = "iOS1: Calendar";
+			productReference = 4BEDFBC52E76E3B700827C23 /* iOS1_Calendar.app */;
+			productType = "com.apple.product-type.application";
+		};
+		4BEDFBDA2E76E3B800827C23 /* iOS1_CalendarTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4BEDFBF32E76E3B800827C23 /* Build configuration list for PBXNativeTarget "iOS1_CalendarTests" */;
+			buildPhases = (
+				4BEDFBD72E76E3B800827C23 /* Sources */,
+				4BEDFBD82E76E3B800827C23 /* Frameworks */,
+				4BEDFBD92E76E3B800827C23 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4BEDFBDD2E76E3B800827C23 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				4BEDFBDE2E76E3B800827C23 /* iOS1: CalendarTests */,
+			);
+			name = iOS1_CalendarTests;
+			packageProductDependencies = (
+			);
+			productName = "iOS1: CalendarTests";
+			productReference = 4BEDFBDB2E76E3B800827C23 /* iOS1_CalendarTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		4BEDFBE42E76E3B800827C23 /* iOS1_CalendarUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4BEDFBF62E76E3B800827C23 /* Build configuration list for PBXNativeTarget "iOS1_CalendarUITests" */;
+			buildPhases = (
+				4BEDFBE12E76E3B800827C23 /* Sources */,
+				4BEDFBE22E76E3B800827C23 /* Frameworks */,
+				4BEDFBE32E76E3B800827C23 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4BEDFBE72E76E3B800827C23 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				4BEDFBE82E76E3B800827C23 /* iOS1: CalendarUITests */,
+			);
+			name = iOS1_CalendarUITests;
+			packageProductDependencies = (
+			);
+			productName = "iOS1: CalendarUITests";
+			productReference = 4BEDFBE52E76E3B800827C23 /* iOS1_CalendarUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4BEDFBBD2E76E3B700827C23 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					4BEDFBC42E76E3B700827C23 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					4BEDFBDA2E76E3B800827C23 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 4BEDFBC42E76E3B700827C23;
+					};
+					4BEDFBE42E76E3B800827C23 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 4BEDFBC42E76E3B700827C23;
+					};
+				};
+			};
+			buildConfigurationList = 4BEDFBC02E76E3B700827C23 /* Build configuration list for PBXProject "iOS1_Calendar" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 4BEDFBBC2E76E3B700827C23;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 4BEDFBC62E76E3B700827C23 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4BEDFBC42E76E3B700827C23 /* iOS1_Calendar */,
+				4BEDFBDA2E76E3B800827C23 /* iOS1_CalendarTests */,
+				4BEDFBE42E76E3B800827C23 /* iOS1_CalendarUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4BEDFBC32E76E3B700827C23 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4BEDFC312E76E8BE00827C23 /* 9.jpeg in Resources */,
+				4BEDFC322E76E8BE00827C23 /* 2.jpeg in Resources */,
+				4BEDFC332E76E8BE00827C23 /* 5.jpeg in Resources */,
+				4BEDFC342E76E8BE00827C23 /* 7.jpeg in Resources */,
+				4BEDFC352E76E8BE00827C23 /* 12.jpeg in Resources */,
+				4BEDFC362E76E8BE00827C23 /* 8.jpeg in Resources */,
+				4BEDFC372E76E8BE00827C23 /* 1.jpeg in Resources */,
+				4BEDFC382E76E8BE00827C23 /* 11.jpeg in Resources */,
+				4BEDFC392E76E8BE00827C23 /* 6.jpeg in Resources */,
+				4BEDFC3A2E76E8BE00827C23 /* 4.jpeg in Resources */,
+				4BEDFC3B2E76E8BE00827C23 /* 3.jpeg in Resources */,
+				4BEDFC3C2E76E8BE00827C23 /* 10.jpeg in Resources */,
+				4BEDFC492E76ED9700827C23 /* i10.jpg in Resources */,
+				4BEDFC4A2E76ED9700827C23 /* i2.jpg in Resources */,
+				4BEDFC4B2E76ED9700827C23 /* i6.jpg in Resources */,
+				4BEDFC4C2E76ED9700827C23 /* i4.jpg in Resources */,
+				4BEDFC4D2E76ED9700827C23 /* i7.jpg in Resources */,
+				4BEDFC4E2E76ED9700827C23 /* i9.jpg in Resources */,
+				4BEDFC4F2E76ED9700827C23 /* i1.jpg in Resources */,
+				4BEDFC502E76ED9700827C23 /* i3.jpg in Resources */,
+				4BEDFC512E76ED9700827C23 /* i12.jpg in Resources */,
+				4BEDFC522E76ED9700827C23 /* i5.jpg in Resources */,
+				4BEDFC532E76ED9700827C23 /* i11.jpg in Resources */,
+				4BEDFC542E76ED9700827C23 /* i8.jpg in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4BEDFBD92E76E3B800827C23 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4BEDFBE32E76E3B800827C23 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4BEDFBC12E76E3B700827C23 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4BEDFBD72E76E3B800827C23 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4BEDFBE12E76E3B800827C23 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4BEDFBDD2E76E3B800827C23 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4BEDFBC42E76E3B700827C23 /* iOS1_Calendar */;
+			targetProxy = 4BEDFBDC2E76E3B800827C23 /* PBXContainerItemProxy */;
+		};
+		4BEDFBE72E76E3B800827C23 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4BEDFBC42E76E3B700827C23 /* iOS1_Calendar */;
+			targetProxy = 4BEDFBE62E76E3B800827C23 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		4BEDFBEF2E76E3B800827C23 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS1: Calendar/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "cosci.iOS1--Calendar";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4BEDFBF02E76E3B800827C23 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS1: Calendar/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "cosci.iOS1--Calendar";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		4BEDFBF12E76E3B800827C23 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		4BEDFBF22E76E3B800827C23 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		4BEDFBF42E76E3B800827C23 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "cosci.iOS1--CalendarTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/iOS1_Calendar.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/iOS1_Calendar";
+			};
+			name = Debug;
+		};
+		4BEDFBF52E76E3B800827C23 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "cosci.iOS1--CalendarTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/iOS1_Calendar.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/iOS1_Calendar";
+			};
+			name = Release;
+		};
+		4BEDFBF72E76E3B800827C23 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "cosci.iOS1--CalendarUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "iOS1: Calendar";
+			};
+			name = Debug;
+		};
+		4BEDFBF82E76E3B800827C23 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "cosci.iOS1--CalendarUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "iOS1: Calendar";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4BEDFBC02E76E3B700827C23 /* Build configuration list for PBXProject "iOS1_Calendar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4BEDFBF12E76E3B800827C23 /* Debug */,
+				4BEDFBF22E76E3B800827C23 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4BEDFBEE2E76E3B800827C23 /* Build configuration list for PBXNativeTarget "iOS1_Calendar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4BEDFBEF2E76E3B800827C23 /* Debug */,
+				4BEDFBF02E76E3B800827C23 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4BEDFBF32E76E3B800827C23 /* Build configuration list for PBXNativeTarget "iOS1_CalendarTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4BEDFBF42E76E3B800827C23 /* Debug */,
+				4BEDFBF52E76E3B800827C23 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4BEDFBF62E76E3B800827C23 /* Build configuration list for PBXNativeTarget "iOS1_CalendarUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4BEDFBF72E76E3B800827C23 /* Debug */,
+				4BEDFBF82E76E3B800827C23 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4BEDFBBD2E76E3B700827C23 /* Project object */;
+}
